@@ -2,11 +2,11 @@
 # Install with: pip install -r requirements.txt
 
 # Core data processing
-pandas>=3.0.2
-numpy>=2.4.4
+pandas>=3.0.3
+numpy>=2.4.6
 
 # Visualization
-matplotlib>=3.10.8
+matplotlib>=3.10.9
 seaborn>=0.13.2
 
 # Scientific computing
@@ -15,4 +15,4 @@ scipy>=1.17.1
 # Optional: Enhanced visualization
 plotly>=6.7.0  # Interactive plots (optional)
 pillow>=12.2.0 # pinned by Snyk to avoid vulnerabilities (CVE-2023-44271, etc.)
-fonttools>=4.62.1 # pinned by Snyk to avoid vulnerabilities (CVE-2024-50602, etc.)
+fonttools>=4.63.0 # pinned by Snyk to avoid vulnerabilities (CVE-2024-50602, etc.)
